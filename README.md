@@ -75,7 +75,7 @@ Both run on your machine. Nothing is sent to Ravenex or any third party.
 
 ## What's intentionally not included
 
-- **No download button.** Saved Vault is for organizing your saves, not for extracting other people's content. To keep originals, use Instagram's full data export — it includes the media files you have rights to.
+- **No download button.** Saved Vault is for organizing your saves, not for extracting other people's content. To keep originals, use Instagram's full data export; it includes the media files you have rights to.
 - **No syncing actions back to Instagram.** No like, unsave, or comment. Automated actions on your account would risk getting it flagged.
 - **No multi-user mode.** This is a tool you run for yourself.
 - **No video or audio playback.** Click a video and it opens on Instagram, where playback respects creators' analytics and Meta's music licensing.
@@ -107,7 +107,7 @@ The proxy writes to `thumb-cache.json` in the project root (or `cache/` in Docke
 
 **Why are some thumbnails missing?** The post was deleted, the account was made private, the account was suspended, or Instagram changed something on their end.
 
-**Can I see full carousels inside the app?** Not currently — Instagram only reliably exposes a single thumbnail per post in their public Open Graph data. Click "Open on Instagram" to see all images. There's a "May be a carousel" indicator on photo posts as a hint.
+**Can I see full carousels inside the app?** Not currently. Instagram only reliably exposes a single thumbnail per post in their public Open Graph data. Click "Open on Instagram" to see all images. There's a "May be a carousel" indicator on photo posts as a hint.
 
 **Can I share my library with others?** No. The whole point is that it's personal and local.
 
@@ -117,7 +117,7 @@ See [docs/FAQ.md](docs/FAQ.md) for more.
 
 ## Contributing
 
-Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). This is a side project — response times vary.
+Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). This is a side project; response times vary.
 
 ## License
 

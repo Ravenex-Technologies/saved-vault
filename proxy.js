@@ -29,10 +29,11 @@ const CONCURRENCY = parseInt(process.env.CONCURRENCY || '10', 10);
 const REQUEST_TIMEOUT_MS = 10_000;
 
 // IG shortcodes are short alphanumeric + underscore + hyphen. Keep this strict
-// — it's the input we hand to the URL, so we don't want anything weird in there.
+// Tt's the input we hand to the URL, so we don't want anything weird in there.
 const SHORTCODE_RE = /^[A-Za-z0-9_-]{5,30}$/;
 
-// Realistic UA — IG returns a stripped page to bare requests. This isn't an
+// Realistic UA 
+// IG returns a stripped page to bare requests. This isn't an
 // attempt to evade detection, it's just the minimum to get the og: tags back.
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 
@@ -89,7 +90,7 @@ async function saveCache() {
   }
 }
 
-// Debounce writes — we only flush every 5s instead of on every cache update.
+// Debounce writes, we only flush every 5s instead of on every cache update.
 function markDirty() {
   dirty = true;
   if (saveTimer) return;
@@ -248,7 +249,7 @@ app.get('/thumb/:shortcode', async (req, res) => {
 // the frontend can't put them directly in <img src> on a re-load. Routing
 // through here means the URL the browser sees is stable.
 //
-// We strictly require the upstream URL to be on IG's CDN — without this check,
+// We strictly require the upstream URL to be on IG's CDN, without this check,
 // this endpoint could be used to fetch arbitrary URLs and proxy them, which
 // would be a tasty SSRF target.
 app.get('/img', async (req, res) => {
@@ -321,8 +322,8 @@ async function shutdown() {
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
 
-// Bind explicitly to localhost. Don't ever serve this proxy on 0.0.0.0 — it
-// would let anyone on the LAN scrape Instagram through your IP.
+// Bind explicitly to localhost. Don't ever serve this proxy on 0.0.0.0
+// It would let anyone on the LAN scrape Instagram through your IP.
 const HOST = process.env.HOST || '127.0.0.1';
 app.listen(PORT, HOST, () => {
   console.log('');

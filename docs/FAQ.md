@@ -16,13 +16,13 @@ Yes. The tool runs entirely on your machine. It doesn't authenticate to Instagra
 
 ### Will Instagram ban my account?
 
-No. The tool doesn't authenticate with your account in any way. It only reads public Open Graph metadata — the same data Instagram serves to any browser visiting a public post URL.
+No. The tool doesn't authenticate with your account in any way. It only reads public Open Graph metadata; the same data Instagram serves to any browser visiting a public post URL.
 
 ## Setup
 
 ### How long does setup take?
 
-Two minutes if you have Docker. Five minutes if you have Node.js. The slow part is waiting for Instagram to email you the data export — a few hours to two days.
+Two minutes if you have Docker. Five minutes if you have Node.js. The slow part is waiting for Instagram to email you the data export; a few hours to two days.
 
 ### Do I need a developer account?
 
@@ -52,11 +52,11 @@ Not currently. Instagram's public Open Graph data only reliably exposes a single
 
 ### Can I download images or videos?
 
-No. This is deliberate. Saved Vault is for organizing your saves, not extracting other people's content. To keep originals, request your full Instagram data export with media files included — that's the legitimate route, and the export contains your saves' media.
+No. This is deliberate. Saved Vault is for organizing your saves, not extracting other people's content. To keep originals, request your full Instagram data export with media files included, that's the legitimate route, and the export contains your saves' media.
 
 ### Does this work with private Instagram accounts (mine)?
 
-Yes for the import — your data export contains all your saves. Thumbnails for posts whose owners have since made their account private won't load.
+Yes for the import; your data export contains all your saves. Thumbnails for posts whose owners have since made their account private won't load.
 
 ### Can I export my organized library?
 
@@ -118,7 +118,7 @@ Hosting a service that fetches Instagram content for other users is exactly what
 
 ### Can I get help?
 
-File an Issue on GitHub with what you were doing, what you expected, what happened, your browser, OS, and install method. Response time varies — this is a side project.
+File an Issue on GitHub with what you were doing, what you expected, what happened, your browser, OS, and install method. Response time varies, this is a side project.
 
 ### Will there be a paid version?
 

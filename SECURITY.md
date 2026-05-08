@@ -21,7 +21,7 @@ Saved Vault is a single-user tool that runs locally. Some context for what that 
 **Out of scope:**
 - Anyone with shell access to your machine can read your data. That's expected.
 - Anyone who can write to your IndexedDB can corrupt your tags and notes. That's expected.
-- The tool depends on Instagram's public website being accessible. If they change their HTML, things break — that's not a security issue.
+- The tool depends on Instagram's public website being accessible. If they change their HTML, things break, that's not a security issue.
 
 ## Defenses in place
 

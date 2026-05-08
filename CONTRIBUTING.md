@@ -20,7 +20,7 @@ Features that **don't fit**:
 - Anything that authenticates to Instagram (this puts users' accounts at risk)
 - Anything that turns this into a multi-user hosted service
 - Anything that automates posting/commenting/liking on Instagram
-- Importing from Instagram's live API (we use the data export only — that's deliberate)
+- Importing from Instagram's live API (we use the data export only; that's deliberate)
 
 If you're not sure whether your idea fits, open an Issue first.
 
@@ -73,7 +73,7 @@ src/SavedVault.jsx    — the entire frontend in one file
 src/main.jsx          — entry point
 ```
 
-Yes, the frontend is one big file. That's deliberate for now — it's small enough that one file is easier to navigate than a folder of small files. If it grows past ~2000 lines, we'll split it.
+Yes, the frontend is one big file. That's deliberate for now, it's small enough that one file is easier to navigate than a folder of small files. If it grows past ~2000 lines, we'll split it.
 
 ## Code of conduct
 

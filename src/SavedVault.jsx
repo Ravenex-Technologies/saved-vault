@@ -113,7 +113,7 @@ function readHashtags(lvs) {
   return tags;
 }
 
-// Deterministic colour from the shortcode — keeps the placeholder grid varied
+// Deterministic colour from the shortcode, keeps the placeholder grid varied
 // without needing to fetch anything.
 function hueFor(s) {
   let h = 0;
@@ -230,7 +230,7 @@ function buildIndex(posts) {
 }
 
 // --- thumbnail fetch / cache ------------------------------------------------
-// Module-level state — shared across all SmartTile instances. A given
+// Module-level state, shared across all SmartTile instances. A given
 // shortcode is fetched at most once per session.
 
 const thumbCache = new Map();      // shortcode -> meta | 'pending'
@@ -292,7 +292,7 @@ function requestThumb(shortcode, type, priority = false) {
   });
 }
 
-// Called when the user changes views — drops queued fetches that may no longer
+// Called when the user changes views, drops queued fetches that may no longer
 // be visible. In-flight fetches are left alone (they'll complete normally).
 function clearPendingFetches() {
   for (const job of pendingFetches) {
@@ -481,7 +481,7 @@ function ImportFlow({ onImport, onClose, hasExisting }) {
             </h2>
             <p className="text-stone-600 leading-relaxed mb-6 text-[15px]">
               Drop your <span className="font-mono text-stone-800 text-sm">saved_posts.json</span> from
-              Instagram's data export. Parsed locally — nothing leaves your browser.
+              Instagram's data export. Parsed locally, nothing leaves your browser.
             </p>
             <button
               onClick={() => fileRef.current?.click()}
@@ -539,7 +539,7 @@ function ImportFlow({ onImport, onClose, hasExisting }) {
 }
 
 // --- VirtualGrid ------------------------------------------------------------
-// Manual windowed rendering — only builds DOM for tiles in (or near) the
+// Manual windowed rendering, only builds DOM for tiles in (or near) the
 // viewport. Critical for libraries with tens of thousands of posts.
 
 function VirtualGrid({ posts, viewedSet, onPostClick, scrollRef }) {
@@ -550,7 +550,7 @@ function VirtualGrid({ posts, viewedSet, onPostClick, scrollRef }) {
   const GAP = 6;
 
   // Responsive column count based on container width. The grid breakpoints
-  // here are tuned empirically — wider screens get more columns.
+  // here are tuned empirically, wider screens get more columns.
   useEffect(() => {
     const measure = () => {
       const el = containerRef.current;
@@ -570,7 +570,7 @@ function VirtualGrid({ posts, viewedSet, onPostClick, scrollRef }) {
     return () => window.removeEventListener('resize', measure);
   }, []);
 
-  // rAF-throttled scroll listener — recomputes which rows to render.
+  // rAF-throttled scroll listener
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
@@ -799,7 +799,7 @@ function PostDetail({ post, state, dispatch }) {
                     Open on Instagram <ExternalLink size={14} />
                   </a>
                   <div className="mt-5 text-white/50 text-[11px] leading-relaxed">
-                    {meta?.error ? 'Could not load preview — proxy may be offline or post unavailable.' : 'Loading…'}
+                    {meta?.error ? 'Could not load preview; proxy may be offline or post unavailable.' : 'Loading…'}
                   </div>
                 </div>
               </div>
@@ -1288,7 +1288,7 @@ export default function SavedVault() {
       } catch (e) {
         console.error('Reset failed:', e);
       }
-      // Hard reload — easiest way to fully reset module-level state
+      // Hard reload: easiest way to fully reset module-level state
       // (thumbCache, search index, etc.) without writing a bunch of plumbing.
       window.location.reload();
     }}

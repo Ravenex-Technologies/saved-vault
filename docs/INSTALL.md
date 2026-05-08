@@ -4,7 +4,7 @@ Saved Vault has two install methods. Pick the one that matches your setup.
 
 ## Method 1: Docker (recommended)
 
-This is the easiest way. Everything runs in containers — no Node.js install needed.
+This is the easiest way. Everything runs in containers, no Node.js install needed.
 
 ### Prerequisites
 
@@ -100,7 +100,7 @@ Instagram emails you a download link. Timing varies:
 - Small accounts: a few hours
 - Large accounts (10K+ saves): up to 48 hours
 
-The link is valid for **4 days** — don't ignore the email.
+The link is valid for **4 days**; don't ignore the email.
 
 ### Where is the file in the export?
 
