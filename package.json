@@ -1,0 +1,54 @@
+{
+  "name": "saved-vault",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A self-hosted browser for your Instagram saved posts. Search, tag, and organize your saves locally.",
+  "keywords": [
+    "instagram",
+    "saved-posts",
+    "bookmark-manager",
+    "self-hosted",
+    "personal-knowledge-management"
+  ],
+  "homepage": "https://github.com/RavenexTechnologies/saved-vault",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RavenexTechnologies/saved-vault.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RavenexTechnologies/saved-vault/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Ravenex Technologies",
+    "url": "https://ravenex.in"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "proxy": "node proxy.js",
+    "start": "concurrently \"node proxy.js\" \"vite\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.383.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

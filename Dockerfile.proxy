@@ -1,0 +1,27 @@
+# Proxy Dockerfile — runs the thumbnail-fetching service
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install only the proxy's runtime deps. We use a minimal package.json here
+# rather than the full project's, to keep the proxy image small.
+RUN echo '{"type":"module","dependencies":{"express":"^4.21.2","cors":"^2.8.5"}}' > package.json && \
+    npm install --omit=dev --silent
+
+COPY proxy.js ./
+
+# Cache directory mounted as volume in compose
+RUN mkdir -p /app/cache
+VOLUME ["/app/cache"]
+ENV CACHE_DIR=/app/cache
+
+EXPOSE 3001
+
+# In Docker we need to bind to all interfaces so the host can reach us.
+# Outside Docker the proxy defaults to 127.0.0.1 for safety.
+ENV HOST=0.0.0.0
+
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+  CMD wget -q -O- http://localhost:3001/status > /dev/null || exit 1
+
+CMD ["node", "proxy.js"]

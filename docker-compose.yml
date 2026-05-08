@@ -1,0 +1,33 @@
+# Saved Vault — docker compose configuration
+# Run with: docker compose up
+# Then open http://localhost:5173
+
+services:
+  proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile.proxy
+    container_name: saved-vault-proxy
+    ports:
+      - "3001:3001"
+    volumes:
+      # Persist the thumbnail cache across container restarts
+      - ./cache:/app/cache
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O-", "http://localhost:3001/status"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: saved-vault-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - proxy
+    restart: unless-stopped
