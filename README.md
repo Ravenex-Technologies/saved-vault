@@ -27,7 +27,7 @@ Saved Vault is a personal tool that fixes this. Import your Instagram data expor
 ## Quick start (Docker)
 
 ```bash
-git clone https://github.com/RavenexTechnologies/saved-vault.git
+git clone https://github.com/Ravenex-Technologies/saved-vault.git
 cd saved-vault
 docker compose up
 ```
@@ -37,7 +37,7 @@ Open http://localhost:5173.
 ## Quick start (without Docker)
 
 ```bash
-git clone https://github.com/RavenexTechnologies/saved-vault.git
+git clone https://github.com/Ravenex-Technologies/saved-vault.git
 cd saved-vault
 npm install
 npm start

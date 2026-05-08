@@ -5,7 +5,7 @@
  * Instagram's data export, renders it with search, tags, and notes. Fetches
  * thumbnails through a small local proxy.
  *
- * Project:  https://github.com/RavenexTechnologies/saved-vault
+ * Project:  https://github.com/Ravenex-Technologies/saved-vault
  * Built by: Ravenex Technologies — https://ravenex.in
  * License:  MIT
  */
@@ -1032,7 +1032,7 @@ function Landing({ onStart, loading }) {
             Ravenex Technologies
           </a>
           {' · '}
-          <a href="https://github.com/RavenexTechnologies/saved-vault" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-stone-700">
+          <a href="https://github.com/Ravenex-Technologies/saved-vault" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-stone-700">
             Source on GitHub
           </a>
         </div>
@@ -1297,7 +1297,7 @@ export default function SavedVault() {
     <Trash2 size={13} /> Reset everything
   </button>
   <a
-    href="https://github.com/RavenexTechnologies/saved-vault"
+    href="https://github.com/Ravenex-Technologies/saved-vault"
     target="_blank"
     rel="noreferrer"
     className="block px-3 py-2 text-[10px] text-stone-400 hover:text-stone-700 mt-2"

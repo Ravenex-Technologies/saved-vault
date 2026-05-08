@@ -11,13 +11,13 @@
     "self-hosted",
     "personal-knowledge-management"
   ],
-  "homepage": "https://github.com/RavenexTechnologies/saved-vault",
+  "homepage": "https://github.com/Ravenex-Technologies/saved-vault",
   "repository": {
     "type": "git",
-    "url": "https://github.com/RavenexTechnologies/saved-vault.git"
+    "url": "https://github.com/Ravenex-Technologies/saved-vault.git"
   },
   "bugs": {
-    "url": "https://github.com/RavenexTechnologies/saved-vault/issues"
+    "url": "https://github.com/Ravenex-Technologies/saved-vault/issues"
   },
   "license": "MIT",
   "author": {

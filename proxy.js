@@ -5,7 +5,7 @@
  * can render thumbnails. Runs locally; nothing is shared with Ravenex or any
  * third party. Cache lives next to the proxy as thumb-cache.json.
  *
- * Project:  https://github.com/RavenexTechnologies/saved-vault
+ * Project:  https://github.com/Ravenex-Technologies/saved-vault
  * Built by: Ravenex Technologies — https://ravenex.in
  * License:  MIT
  */
@@ -304,7 +304,7 @@ app.get('/status', (_req, res) => {
 app.get('/', (_req, res) => res.json({
   name: 'saved-vault-proxy',
   vendor: 'Ravenex Technologies',
-  source: 'https://github.com/RavenexTechnologies/saved-vault',
+  source: 'https://github.com/Ravenex-Technologies/saved-vault',
 }));
 
 // --- lifecycle --------------------------------------------------------------
